@@ -1,0 +1,374 @@
+fileFormatVersion: 2
+guid: 57303ace968dd1142bd7043a1fc0dd9f
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: atticbg_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 588
+        width: 1003
+        height: 915
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -501.5, y: -457.5}
+        - {x: -501.5, y: -282.4641}
+        - {x: 55.5, y: -285.5}
+        - {x: 47.5, y: 92.5}
+        - {x: -33.5, y: 109.5}
+        - {x: -243.5, y: 98.5}
+        - {x: -501.5, y: 255.5}
+        - {x: -501.5, y: 457.5}
+        - {x: 501.5, y: 457.5}
+        - {x: 501.5, y: 306.5}
+        - {x: 449.5, y: 232.5}
+        - {x: 314.5, y: 144.5}
+        - {x: 226.5, y: 55.5}
+        - {x: 183.5, y: -268.5}
+        - {x: 254.5, y: -276.5}
+        - {x: 257.5, y: -457.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 583c76db77c746242bc20aae763fa8c0
+      internalID: -1001155077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atticbg_1
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 596
+        width: 209
+        height: 1004
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -104.5, y: -502}
+        - {x: -104.5, y: -113}
+        - {x: -47.5, y: 502}
+        - {x: 104.5, y: 502}
+        - {x: 104.5, y: -502}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9187fd529f6e1094aa2cc8e4a4791a00
+      internalID: -913851612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atticbg_2
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 378
+        width: 1001
+        height: 1222
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 329.5, y: -127}
+        - {x: 216.5, y: -260}
+        - {x: 63.5, y: -455}
+        - {x: 60.5, y: -611}
+        - {x: -500.5, y: -611}
+        - {x: -500.5, y: -502}
+        - {x: -370.5, y: -481}
+        - {x: -344.5, y: 611}
+        - {x: 500.5, y: 611}
+        - {x: 500.5, y: -112}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a32671e561b68b943adfcb074454ff2a
+      internalID: -316666865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atticbg_3
+      rect:
+        serializedVersion: 2
+        x: 2149
+        y: 408
+        width: 411
+        height: 1192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a807eb80d1ee46e4698c232a48684e71
+      internalID: 1052522693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atticbg_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 307
+        width: 997
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9b60ab3bf3b3d340a50d22468287271
+      internalID: -1356620978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atticbg_5
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 0
+        width: 2475
+        height: 406
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -1237.5, y: -203}
+        - {x: -1237.5, y: 86}
+        - {x: -368.5, y: 85}
+        - {x: -59.5, y: 126}
+        - {x: 898.5, y: 203}
+        - {x: 1237.5, y: 203}
+        - {x: 1237.5, y: -203}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8b2f3335a5f6b24aa5e34d661ab39e7
+      internalID: -1706831221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atticbg_6
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 748
+        width: 235
+        height: 371
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -48.5, y: -185.5}
+        - {x: -117.5, y: -58.5}
+        - {x: -117.5, y: 185.5}
+        - {x: 117.5, y: 185.5}
+        - {x: 117.5, y: -185.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a20cb14b1f86a4d4c935f47c2f1488fb
+      internalID: -1897411107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atticbg_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 771
+        width: 534
+        height: 372
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1da6ad76a3dd8524db9b79f0d99dc2e3
+      internalID: -1664527213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atticbg_8
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 447
+        width: 445
+        height: 431
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -222.5, y: -215.5}
+        - {x: -222.5, y: -95.5}
+        - {x: -45.5, y: 129.5}
+        - {x: 19.5, y: 193.5}
+        - {x: 222.5, y: 215.5}
+        - {x: 222.5, y: -215.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ccee2c5e5cfd3e429ab82cb206061d6
+      internalID: -1390371575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      atticbg_0: -1001155077
+      atticbg_1: -913851612
+      atticbg_2: -316666865
+      atticbg_3: 1052522693
+      atticbg_4: -1356620978
+      atticbg_5: -1706831221
+      atticbg_6: -1897411107
+      atticbg_7: -1664527213
+      atticbg_8: -1390371575
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

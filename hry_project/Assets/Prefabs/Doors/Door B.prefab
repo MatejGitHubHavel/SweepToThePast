@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &426053533525219871
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 906173839063864978, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: itemData
+      value: 
+      objectReference: {fileID: 11400000, guid: b425fc1b404257d48ac4992e74cfa77e, type: 2}
+    - target: {fileID: 1174675273131620541, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -892335675, guid: 30fd421aa2ef0c64c8852404d7eaf240, type: 3}
+    - target: {fileID: 1258253005629852283, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: selected
+      value: 
+      objectReference: {fileID: -1114708176, guid: 30fd421aa2ef0c64c8852404d7eaf240, type: 3}
+    - target: {fileID: 1740433858871284941, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1740433858871284941, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1740433858871284941, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1740433858871284941, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1740433858871284941, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1740433858871284941, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1740433858871284941, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1740433858871284941, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1740433858871284941, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1740433858871284941, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1966496479989851194, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -1716255316, guid: 9117707792552dd4b97cd11f7e00b5f7, type: 3}
+    - target: {fileID: 1966496479989851194, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4109326990616039764, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: selected
+      value: 
+      objectReference: {fileID: -1669880196, guid: 30fd421aa2ef0c64c8852404d7eaf240, type: 3}
+    - target: {fileID: 5385458979938916166, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -1376267019, guid: 30fd421aa2ef0c64c8852404d7eaf240, type: 3}
+    - target: {fileID: 5586007332243800010, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: activated
+      value: 
+      objectReference: {fileID: -1648179222, guid: 30fd421aa2ef0c64c8852404d7eaf240, type: 3}
+    - target: {fileID: 5589023363513853995, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 5c957e1d2367d814b815f03ebe4e50ec, type: 2}
+    - target: {fileID: 6988565073297119613, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: requestedItem
+      value: 
+      objectReference: {fileID: 11400000, guid: b425fc1b404257d48ac4992e74cfa77e, type: 2}
+    - target: {fileID: 7160488670184322238, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}
+      propertyPath: m_Name
+      value: Door B
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0e2cbd1d2bbfb294aba7540bd8cd31bf, type: 3}

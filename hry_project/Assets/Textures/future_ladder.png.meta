@@ -1,0 +1,748 @@
+fileFormatVersion: 2
+guid: 658a42f6426867e46b27e6975846a843
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: future_ladder_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1466
+        width: 409
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e9ad4ca5e2514f409e6945ebcbc3cfa
+      internalID: 2085737043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_7
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 1323
+        width: 350
+        height: 264
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62ed5d8f382737b4190e3b57a6913bb4
+      internalID: 2074311634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_8
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 1466
+        width: 119
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6641d08a49dd2c48a0236db5d05b8d7
+      internalID: -794487349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_10
+      rect:
+        serializedVersion: 2
+        x: 1797
+        y: 1441
+        width: 226
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0a60b024663f9740bb09fda2218b248
+      internalID: 379084199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_11
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 1451
+        width: 223
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 964b33efdaee5f34a8db05392a8b16f7
+      internalID: -1190171192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1327
+        width: 409
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 850593fe2c5b5974aaf5f14d0ea0eeb1
+      internalID: -861764072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1144
+        width: 552
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 116c03d8dded870408d8a33b3a92427c
+      internalID: -1198089053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_17
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 1014
+        width: 358
+        height: 274
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7f30b9cb2534e448bc2c2f7c1417bc4
+      internalID: -385672703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_18
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 1181
+        width: 350
+        height: 269
+      alignment: 9
+      pivot: {x: 0.50884384, y: 0.49423093}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -175, y: -134.5}
+        - {x: -175, y: 134.5}
+        - {x: 106, y: 134.5}
+        - {x: 175, y: 62.5}
+        - {x: 175, y: -134.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a734b5a340200054992279fa50424d43
+      internalID: 536569726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1014
+        width: 552
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18891762b176290479efbfe1f6ca17fc
+      internalID: 1316108058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_20
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 854
+        width: 500
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a65142809b6529d40aac017a5a89ffb0
+      internalID: -1726186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_21
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 17
+        width: 192
+        height: 957
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2198e2d2f1929041be79ca672bed2e5
+      internalID: -1829013239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_2
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 12
+        width: 1014
+        height: 1252
+      alignment: 9
+      pivot: {x: 0.2767369, y: 0.11826418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -430, y: -617}
+        - {x: -441, y: -299}
+        - {x: -411, y: -3}
+        - {x: -274, y: 17}
+        - {x: -91, y: 45}
+        - {x: -102, y: 203}
+        - {x: -85, y: 255}
+        - {x: -113, y: 278}
+        - {x: -316, y: 626}
+        - {x: -257, y: 626}
+        - {x: 84, y: 466}
+        - {x: 275, y: 459}
+        - {x: 320, y: 475}
+        - {x: 447, y: 436}
+        - {x: 507, y: 403}
+        - {x: 507, y: -617}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75ab28d6d540c6941aba8f5726012612
+      internalID: -718087427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_3
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 1411
+        width: 255
+        height: 184
+      alignment: 9
+      pivot: {x: 0.24528186, y: 0.663892}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 570804e05cf008a48894f808824eddc7
+      internalID: 290418555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_6
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 1318
+        width: 350
+        height: 264
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26858c8b158ee624e968cc4df399ef0d
+      internalID: 1325240966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_22
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 14
+        width: 192
+        height: 962
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3fff8cb381c2364695ad75fd865ecc1
+      internalID: 1587695675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_23
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 697
+        width: 501
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1ed6d4fae2df0c49b61462411bcf2cf
+      internalID: -1514436808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_25
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 17
+        width: 144
+        height: 641
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f26c4787365e2c49b20770dfc6fa8be
+      internalID: -55482984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_27
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 18
+        width: 130
+        height: 639
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c94b5ddfc7a219346b563fb8a4124240
+      internalID: 2068926180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_30
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 6
+        width: 113
+        height: 406
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f54a694e9bcccc4aa71a88b69a6f29e
+      internalID: -1574546514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_31
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 0
+        width: 148
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2690af653ef2e3b4ba0180a998d6a919
+      internalID: 1005678111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_1
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 704
+        width: 358
+        height: 274
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 179, y: 53}
+        - {x: 167, y: 23}
+        - {x: 150, y: -137}
+        - {x: -179, y: -137}
+        - {x: -179, y: 137}
+        - {x: 129, y: 137}
+        - {x: 142, y: 82}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b907be418e9729d4da0d3a7e76c1addd
+      internalID: 1967826687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_4
+      rect:
+        serializedVersion: 2
+        x: 1797
+        y: 1297
+        width: 226
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -113, y: -74.5}
+        - {x: -113, y: 74.5}
+        - {x: 113, y: 74.5}
+        - {x: 113, y: 53.5}
+        - {x: 45, y: 46.5}
+        - {x: 46, y: 6.5}
+        - {x: 78, y: -74.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a5365cc34319004eb2fa83a7ac5764a
+      internalID: 2068177842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_5
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 0
+        width: 1890
+        height: 1600
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -542, y: -800}
+        - {x: -711, y: -139}
+        - {x: -690, y: 235}
+        - {x: -735, y: 259}
+        - {x: -782, y: 257}
+        - {x: -821, y: 294}
+        - {x: -880, y: 315}
+        - {x: -945, y: 293}
+        - {x: -945, y: 359}
+        - {x: -787, y: 438}
+        - {x: -688, y: 547}
+        - {x: -360, y: 599}
+        - {x: -299, y: 800}
+        - {x: 945, y: 800}
+        - {x: 945, y: -24}
+        - {x: 86, y: -800}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1db068d8ef178fd4090b2eac95650f7e
+      internalID: 985802640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: future_ladder_9
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 1343
+        width: 85
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c12a52c8043ac74d9e4efbab74d91a5
+      internalID: -1665708526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      future_ladder_0: 2085737043
+      future_ladder_1: 1967826687
+      future_ladder_10: 379084199
+      future_ladder_11: -1190171192
+      future_ladder_12: 412418526
+      future_ladder_13: 1530380708
+      future_ladder_14: -1909880120
+      future_ladder_15: -861764072
+      future_ladder_16: -1198089053
+      future_ladder_17: -385672703
+      future_ladder_18: 536569726
+      future_ladder_19: 1316108058
+      future_ladder_2: -718087427
+      future_ladder_20: -1726186
+      future_ladder_21: -1829013239
+      future_ladder_22: 1587695675
+      future_ladder_23: -1514436808
+      future_ladder_24: 1765754366
+      future_ladder_25: -55482984
+      future_ladder_26: -1408026314
+      future_ladder_27: 2068926180
+      future_ladder_28: 1889808049
+      future_ladder_29: 1422822027
+      future_ladder_3: 290418555
+      future_ladder_30: -1574546514
+      future_ladder_31: 1005678111
+      future_ladder_4: 2068177842
+      future_ladder_5: 985802640
+      future_ladder_6: 1325240966
+      future_ladder_7: 2074311634
+      future_ladder_8: -794487349
+      future_ladder_9: -1665708526
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

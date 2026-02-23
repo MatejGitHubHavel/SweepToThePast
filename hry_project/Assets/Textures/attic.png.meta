@@ -1,0 +1,2927 @@
+fileFormatVersion: 2
+guid: 25c3c0f550fe22348a4483e732308e91
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: attic_0
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 676
+        width: 178
+        height: 475
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -89, y: -237.5}
+        - {x: -90.5, y: 83}
+        - {x: -87.5, y: 140}
+        - {x: -65, y: 156.5}
+        - {x: -54.5, y: 235}
+        - {x: 61.5, y: 234}
+        - {x: 46.5, y: 168}
+        - {x: 89, y: 140.5}
+        - {x: 89, y: -237.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aabac295a0ebc74458cd30e99de5c0e5
+      internalID: 928307952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_1
+      rect:
+        serializedVersion: 2
+        x: 2306
+        y: 761
+        width: 215
+        height: 829
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -103.5, y: -404.5}
+        - {x: -107.5, y: 414.5}
+        - {x: 107.5, y: 414.5}
+        - {x: 107.5, y: -410.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e90dc02242131ea47a043cf9cac4330f
+      internalID: 557328469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_3
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1448
+        width: 354
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 349d6b66f92aeb84ca2d0178b6f77494
+      internalID: -604410289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_4
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 887
+        width: 516
+        height: 634
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -107, y: -317}
+        - {x: -258, y: -317}
+        - {x: -32, y: 11}
+        - {x: 135, y: 208}
+        - {x: 159, y: 317}
+        - {x: 258, y: 317}
+        - {x: 258, y: 130}
+        - {x: 258, y: -77}
+        - {x: 54, y: -59}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8518a675b493fd243ae612c93d3449c0
+      internalID: -977077257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_5
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 1316
+        width: 120
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2caaf6d01c1a3ae478b0758b3699775e
+      internalID: -1599981029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_6
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 501
+        width: 892
+        height: 1086
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -319, y: -12}
+        - {x: -430.52808, y: 8.84375}
+        - {x: -446, y: 140.31567}
+        - {x: -427.20557, y: 543}
+        - {x: -298.7295, y: 542.83655}
+        - {x: -300.33875, y: 146.03943}
+        - {x: 51.960693, y: 149.37805}
+        - {x: 38.921143, y: 16.59851}
+        - {x: -63.149536, y: 7.929199}
+        - {x: -51.651855, y: -384.23547}
+        - {x: 429.4265, y: -380.54938}
+        - {x: 440, y: -536}
+        - {x: -162.68604, y: -530.34814}
+        - {x: -169.41638, y: -389.89752}
+        - {x: -143.8772, y: -372.43677}
+        - {x: -140, y: -118}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2bea7b6d696fd5408d00df1f0573371
+      internalID: 704623606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_7
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 1211
+        width: 209
+        height: 377
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23ffd2b28f68af042b0f8041c014bf14
+      internalID: -1401655020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_8
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 1203
+        width: 217
+        height: 385
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -107.74536, y: -192.5}
+        - {x: -108.5, y: 192.5}
+        - {x: 108.5, y: 192.5}
+        - {x: 108.5, y: -192.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b4ea397c2fd3d6438f6194473a4928b
+      internalID: 105891724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_9
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1333
+        width: 349
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cf7c198b49a6cb4fa8d1ffb5f1efd9c
+      internalID: 1110925382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_11
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1178
+        width: 555
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b28cc14fbe4dc874b965acba810c586c
+      internalID: -1831618629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_12
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1029
+        width: 469
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 022f7f948fe04e948ba7a19732791e9b
+      internalID: 1074841571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_13
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 612
+        width: 207
+        height: 551
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82bacf57a70d46f45a553cb97c1fac01
+      internalID: -2003473948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_14
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 917
+        width: 545
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a17aca9987962fd4bb0db49237ea203f
+      internalID: 57772598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_15
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 757
+        width: 462
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 465c2532a62653a4f8dd0b33cff1d5c1
+      internalID: 676188841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_16
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 102
+        width: 220
+        height: 797
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a7328b686a9eaf4a8dccbdf22b67a45
+      internalID: -199242927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_17
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 462
+        width: 376
+        height: 265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71e382848b3437141b6d001ade4686b7
+      internalID: -908063517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_18
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 71
+        width: 485
+        height: 626
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -242.5, y: -313}
+        - {x: -242.5, y: -245.70734}
+        - {x: 109.33838, y: 213.47949}
+        - {x: 148.16931, y: 313}
+        - {x: 242.5, y: 313}
+        - {x: 242.5, y: -81.732666}
+        - {x: 49.150757, y: -74.28046}
+        - {x: -82.55322, y: -313}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f00a549d57aa2645b1b04015184c200
+      internalID: -1462335335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_19
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 40
+        width: 224
+        height: 547
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b8d8375062f1b74d9323bfdf78caf45
+      internalID: 1167990379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_20
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 52
+        width: 207
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d28539997cff8e41b247a276b8f1558
+      internalID: -488660674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_21
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 37
+        width: 224
+        height: 559
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89c33f5d09f94fa4daac9a2d406b2a1a
+      internalID: -281252379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_22
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 44
+        width: 161
+        height: 449
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cedff1e57d5a38440b47066b1fe91267
+      internalID: 211867618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_2
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 1320
+        width: 120
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9571cf226fdd1aa4e9f50ff542966528
+      internalID: -144138425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1907
+        width: 1700
+        height: 268
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -152, y: -134}
+        - {x: -850, y: -134}
+        - {x: -850, y: 134}
+        - {x: -498, y: 134}
+        - {x: -454, y: 121}
+        - {x: -415, y: 134}
+        - {x: -343, y: 134}
+        - {x: -303, y: 121}
+        - {x: -264, y: 133}
+        - {x: -232, y: 134}
+        - {x: -209, y: 125}
+        - {x: -125, y: 128}
+        - {x: -103, y: 134}
+        - {x: -80, y: 134}
+        - {x: -58, y: 126}
+        - {x: 17, y: 125}
+        - {x: 50, y: 134}
+        - {x: 98, y: 134}
+        - {x: 121, y: 123}
+        - {x: 156, y: 123}
+        - {x: 182, y: 134}
+        - {x: 226, y: 134}
+        - {x: 293, y: 120}
+        - {x: 353, y: 134}
+        - {x: 561, y: 134}
+        - {x: 696, y: 134}
+        - {x: 850, y: 133}
+        - {x: 850, y: -134}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 064afbcee52a67545a3ae091f1a74cd8
+      internalID: -2129739258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1635
+        width: 1700
+        height: 269
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d51e2a133d867b48aaf855fa26faacf
+      internalID: -713181457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_24
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 1616
+        width: 691
+        height: 874
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -345.5, y: -437}
+        - {x: -345.5, y: 313}
+        - {x: -205.5, y: 318}
+        - {x: -186.5, y: 437}
+        - {x: 345.5, y: 437}
+        - {x: 345.5, y: -437}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1d38092a637b42469eb6e4979681109
+      internalID: -1938431432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_25
+      rect:
+        serializedVersion: 2
+        x: 2452
+        y: 1612
+        width: 728
+        height: 648
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0f2063493146e248bfa8fab4fb000df
+      internalID: 517451249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_26
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 2167
+        width: 118
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86b6d995fa44c6f4e86ff4ebee704dbd
+      internalID: 783827807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_27
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 2163
+        width: 118
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3f365103bfa31b46a2cbf04f4cb983c
+      internalID: -507894652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_28
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 2322
+        width: 118
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6426c1b8b21376841807a5cab6372614
+      internalID: 2102465931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_29
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 2171
+        width: 118
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46eccf5f417b8c84c9d72ea38713e2b6
+      internalID: -1511564908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_30
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 2320
+        width: 118
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fa6d9751c298ef4c883d100e50fb529
+      internalID: -948215209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_31
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 2168
+        width: 118
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d52d1ac65b720b4d850f50b3754e91b
+      internalID: 1304768978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_32
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 2172
+        width: 150
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 130f34834ea62464f8e2509ec52b658f
+      internalID: -481818210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_33
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 2170
+        width: 150
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69bbdef718677ee4e95687e59d5dc7f7
+      internalID: -530581648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_34
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 2171
+        width: 150
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92bdcc145256e874894f47124cef0cdd
+      internalID: 412688012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_35
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 2167
+        width: 117
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99cb9f3743a05f24cb7ded036fa40673
+      internalID: 1834070011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_36
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2164
+        width: 117
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 170795e6c13a2344db5c78599e677193
+      internalID: -28727367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_37
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 2173
+        width: 117
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc6e9a87711faba4fbbe9be11af28191
+      internalID: 41760862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_38
+      rect:
+        serializedVersion: 2
+        x: 2609
+        y: 1438
+        width: 317
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 186a7e03142120f4f8d5468b712b65cc
+      internalID: 1186215584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_39
+      rect:
+        serializedVersion: 2
+        x: 2610
+        y: 1327
+        width: 375
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b91c8ae9bf4a7274dac3cc63399a7e8d
+      internalID: 1723653302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_40
+      rect:
+        serializedVersion: 2
+        x: 2615
+        y: 1192
+        width: 343
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b470de684f068c46b1772db036f893b
+      internalID: -1679874274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_41
+      rect:
+        serializedVersion: 2
+        x: 2610
+        y: 1036
+        width: 352
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adbad45fbab2be34dba110e14aa030c3
+      internalID: -1063481124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_42
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 896
+        width: 353
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13303b673b389fa409e7ca224f41bd85
+      internalID: 1663531482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_43
+      rect:
+        serializedVersion: 2
+        x: 2609
+        y: 759
+        width: 358
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96f2c87517a227346be82b29ab3569bb
+      internalID: 603935424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_44
+      rect:
+        serializedVersion: 2
+        x: 2615
+        y: 551
+        width: 354
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e130ce4f24d5974e9ae8d6308934eca
+      internalID: -1391047544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_45
+      rect:
+        serializedVersion: 2
+        x: 2616
+        y: 369
+        width: 376
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 759b0eb239f620244aa51366ef79d301
+      internalID: -770453390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_46
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 2384
+        width: 317
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55fb424a9da27f341885e5e314076e14
+      internalID: 5896468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_47
+      rect:
+        serializedVersion: 2
+        x: 2314
+        y: 2545
+        width: 254
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -127, y: -176}
+        - {x: -127, y: 67}
+        - {x: 50, y: 160}
+        - {x: 127, y: 139}
+        - {x: 127, y: -176}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47d9170b63cbf2242bacf4baa4d05924
+      internalID: 415069554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_48
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 2489
+        width: 1560
+        height: 565
+      alignment: 9
+      pivot: {x: 0.50000024, y: 0.4809566}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 573, y: -271.5}
+        - {x: 588, y: -135.5}
+        - {x: 553, y: 58.5}
+        - {x: 504, y: 104.5}
+        - {x: 427, y: 113.5}
+        - {x: 293, y: 55.5}
+        - {x: 246, y: -104.5}
+        - {x: 247.15698, y: -277.9248}
+        - {x: 111, y: -276.5}
+        - {x: 119, y: -6.5}
+        - {x: 97, y: 70.5}
+        - {x: 55, y: 92.5}
+        - {x: -39, y: 112.5}
+        - {x: -116, y: 75.5}
+        - {x: -133, y: -29.5}
+        - {x: -259, y: -28.5}
+        - {x: -283, y: 80.5}
+        - {x: -345, y: 107.5}
+        - {x: -459, y: 90.5}
+        - {x: -505, y: -56.5}
+        - {x: -502, y: -220.5}
+        - {x: -780, y: -197.5}
+        - {x: -780, y: 283.5}
+        - {x: 780, y: 283.5}
+        - {x: 780, y: -283.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ae748b205a9def40b8d994fce560075
+      internalID: 387233860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2324
+        width: 1255
+        height: 865
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 329.5, y: -78.5}
+        - {x: 250.5, y: -169.5}
+        - {x: 105.5, y: -176.5}
+        - {x: 27.5, y: 30.5}
+        - {x: -42.5, y: 136.5}
+        - {x: -168.5, y: 170.5}
+        - {x: -301.5, y: 206.5}
+        - {x: -440.5, y: 70.5}
+        - {x: -451.5, y: -42.5}
+        - {x: -459.5, y: -113.5}
+        - {x: -456.5, y: -146.5}
+        - {x: -412.5, y: -432.5}
+        - {x: -627.5, y: -432.5}
+        - {x: -621.5, y: 421.5}
+        - {x: -238.5, y: 410.5}
+        - {x: -9.5, y: 401.5}
+        - {x: 118.5, y: 395.5}
+        - {x: 307.5, y: 397.5}
+        - {x: 627.5, y: 432.5}
+        - {x: 627.5, y: -66.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 449bffaa9b3a1a949bc016f52c994f73
+      internalID: -1642911790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_50
+      rect:
+        serializedVersion: 2
+        x: 2363
+        y: 21
+        width: 797
+        height: 279
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4bfb2c1d727a28409ac6c0b2de89a42
+      internalID: -1229017556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_51
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 2423
+        width: 508
+        height: 518
+      alignment: 9
+      pivot: {x: 0.52013284, y: 0.46038198}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -254, y: -259}
+        - {x: -246, y: -1}
+        - {x: -242, y: 104}
+        - {x: -213, y: 222}
+        - {x: -12, y: 253}
+        - {x: 254, y: 259}
+        - {x: 254, y: -118}
+        - {x: 152, y: -194}
+        - {x: 32, y: -259}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 696a7e7e64f25934182e7545f733d5f3
+      internalID: -1261491238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_52
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 3194
+        width: 481
+        height: 556
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deeea3c76a1ae3340a0adb36fe6017f8
+      internalID: -1965034232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_53
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 2560
+        width: 188
+        height: 289
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9585cf5caf6c0b04d955f660fab0cc19
+      internalID: 1897371833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_54
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 2565
+        width: 188
+        height: 289
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c677eff7e1eb5d044bd6b69d8ed2ae6b
+      internalID: 1885508382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_55
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 3334
+        width: 269
+        height: 237
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 134.5, y: -98.5}
+        - {x: 134.5, y: -118.5}
+        - {x: 39.5, y: -118.5}
+        - {x: -134.5, y: -118.5}
+        - {x: -134.5, y: -58.5}
+        - {x: 7.5, y: 118.5}
+        - {x: 30.5, y: 118.5}
+        - {x: 84.5, y: -5.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23b97c664a1bbec4e81007e7741bab04
+      internalID: 1350937279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_56
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 3481
+        width: 61
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1309744452c1e554e9fbe7e53f415a79
+      internalID: 1262463197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_57
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 3438
+        width: 80
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33247098d751bf349bd8b3b0aae3fbeb
+      internalID: -1966058955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_58
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 3316
+        width: 72
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 2, y: -59}
+        - {x: -36, y: -59}
+        - {x: -36, y: 59}
+        - {x: 36, y: 59}
+        - {x: 36, y: -15}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f516487eaab814f49bcc8c843dbb6d8e
+      internalID: -2070408897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_59
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 3286
+        width: 73
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f5c66f5e56fa534bb10c1d11583dc9a
+      internalID: -2018977394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_60
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 3377
+        width: 78
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf92cbb3ca2b2f5448db0c44783ff00d
+      internalID: -1865716589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_61
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 3394
+        width: 90
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -7, y: -42.5}
+        - {x: -45, y: -24.5}
+        - {x: -45, y: 42.5}
+        - {x: 45, y: 42.5}
+        - {x: 45, y: -42.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c861538e689340944a99685a4b51c541
+      internalID: -879879606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_62
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 3352
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8205d1e10f6361e4faf1be0b4784f6e1
+      internalID: -209061825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_63
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 3308
+        width: 90
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -36, y: -34}
+        - {x: -42, y: 34}
+        - {x: 45, y: 34}
+        - {x: 45, y: -17}
+        - {x: 30, y: -34}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1eb2d5c2e2ba04408a65c024a4ba072
+      internalID: -1164005641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_64
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 3178
+        width: 109
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18c769887b46bed459872325a7cacb5a
+      internalID: 1557742145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_65
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 3165
+        width: 104
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f41d67de1cb8aef469372266cab785de
+      internalID: -527461648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_66
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 3157
+        width: 95
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 2.5, y: -43.5}
+        - {x: -33.5, y: -37.5}
+        - {x: -47.5, y: -20.5}
+        - {x: -47.5, y: 45.5}
+        - {x: 47.5, y: 45.5}
+        - {x: 47.5, y: -45.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c9619e3fe5cdbf4d8de4dbf299587fc
+      internalID: 196845913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_67
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 3248
+        width: 98
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -49, y: -40}
+        - {x: -49, y: -16}
+        - {x: -49, y: 25}
+        - {x: -26, y: 39}
+        - {x: 49, y: 40}
+        - {x: 49, y: -40}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09cb1d92c370c3e4abe37b48210c0e45
+      internalID: 2030890012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_68
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 3251
+        width: 56
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d3cfdeed4891d1489f660d9ad7ab6ac
+      internalID: -905233891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_69
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 3159
+        width: 67
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ca0f6c3c70a9394a85cbf2f59584c19
+      internalID: 582925474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_70
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 3240
+        width: 60
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afb13b222f070a74888b09fd113e8722
+      internalID: 104055865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_71
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 3250
+        width: 86
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53d3e68e293622147b1dd89e632f8d4d
+      internalID: -1954141050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_72
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 3216
+        width: 58
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af424b12bf2ffa24bb129499a5c98488
+      internalID: -804081812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_73
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 3305
+        width: 53
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f76f804e2bc670544a6e86ed85df67fe
+      internalID: -1655852147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_74
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 3410
+        width: 68
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2da54c032c985d447bd22ca0c3c2533c
+      internalID: 655647055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_75
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 3481
+        width: 77
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db0c6f4c239889843a3c93384184019c
+      internalID: 654812040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_76
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 3468
+        width: 66
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fcc7fa33a2ba1c4eac6e9f3674a1f3c
+      internalID: -1517989047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_77
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 3490
+        width: 68
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 424c6f015c1d2984a8b88c4655935d0d
+      internalID: 1180651838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_78
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 3401
+        width: 60
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b298fef38e43e14490d44ba31a52fc8
+      internalID: 969647732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_79
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 3334
+        width: 43
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df59074d067070b448e6378a63ebb78b
+      internalID: 1374778075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_81
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 3297
+        width: 94
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa2b8f85454f7b747b016bab13b0adc6
+      internalID: 1175582717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_80
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 3240
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f07af237457d4734cb2b3136029c10a0
+      internalID: 1108052107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_82
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 3184
+        width: 90
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7111d929e59c77a4abb437a0b80d5163
+      internalID: -1478270012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_83
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 3248
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -10.5, y: -43}
+        - {x: -41.5, y: 5}
+        - {x: -41.5, y: 43}
+        - {x: 41.5, y: 43}
+        - {x: 41.5, y: -43}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2aeeaf70e1afe94d9852813ff2a8b94
+      internalID: -1884911091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_84
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 3292
+        width: 38
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c117d6663cf97a044bf1dcc77bd41f81
+      internalID: 691946460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_85
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 3342
+        width: 51
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcfafaf7dcb4ae3468d9e40ddaddf8cc
+      internalID: -1463043427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_86
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 3394
+        width: 63
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffcbaf713d3d5704aa8fa04846e39686
+      internalID: -1684609946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_87
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 3370
+        width: 59
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 0.5, y: -42.5}
+        - {x: -28.5, y: -13.5}
+        - {x: -29.5, y: 42.5}
+        - {x: 29.5, y: 42.5}
+        - {x: 29.5, y: -42.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00c75a87b1d24f34e85ae5793b87adeb
+      internalID: 1114565678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_88
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 3063
+        width: 96
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75428beb5f58b724193b8c5822c410b4
+      internalID: 1050698121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_89
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 3053
+        width: 81
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b068e9d56764a6d4c8874e00f49b30b7
+      internalID: 1496903386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_90
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 3062
+        width: 75
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 32.5, y: -66.5}
+        - {x: -37.5, y: -66.5}
+        - {x: -34.5, y: 66.5}
+        - {x: 13.5, y: 66.5}
+        - {x: 37.5, y: 56.5}
+        - {x: 16.5, y: 3.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 014b60fcdc1a5914e9d57483b1a19bc6
+      internalID: 489434528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_91
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 3166
+        width: 123
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 61.5, y: -39}
+        - {x: -61.5, y: -39}
+        - {x: -61.5, y: 39}
+        - {x: 34.5, y: 39}
+        - {x: 61.5, y: 11}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6f8bce52de41514d95e16a7fea22fe2
+      internalID: -2127993265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_92
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 3226
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -22.5, y: -50}
+        - {x: -38.5, y: -23}
+        - {x: -18.5, y: 6}
+        - {x: 3.5, y: 53}
+        - {x: 38.5, y: 53}
+        - {x: 38.5, y: -38}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 476b96f34b04b8448924f0089ec4fe0b
+      internalID: 1045994753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_93
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 3336
+        width: 123
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efb72c2005c319d44b8efa6583baae74
+      internalID: 1869897530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_94
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 3349
+        width: 63
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed607273d2fef514e9fc0aa0216f7134
+      internalID: -612387281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_95
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 3270
+        width: 86
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b042de9abb518d4bb9f97d603489f1c
+      internalID: 612910480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_96
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 3103
+        width: 87
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -36.5, y: -81}
+        - {x: -22.5, y: -14}
+        - {x: -37.5, y: 19}
+        - {x: -31.5, y: 66}
+        - {x: -22.5, y: 70}
+        - {x: 19.5, y: 81}
+        - {x: 43.5, y: 81}
+        - {x: 43.5, y: -81}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47731ec68d9da1f4eac0f5889942b183
+      internalID: 2074319779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_97
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 3151
+        width: 99
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 636a728117da6d44bb4f4cfa65b71717
+      internalID: 265890062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_98
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 3228
+        width: 75
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c7bf8ce402bd5a4c94ce3c9b95672cf
+      internalID: -284486696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_99
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 3232
+        width: 73
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 2.5, y: -35.5}
+        - {x: -36.5, y: -51.5}
+        - {x: -36.5, y: 51.5}
+        - {x: 36.5, y: 51.5}
+        - {x: 36.5, y: -39.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b5f2e111329a3b438df3db5c54325b1
+      internalID: 225817557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_100
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 3141
+        width: 98
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42a46d9f729047b468ad9b8dab3f91c0
+      internalID: 1207481383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_101
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 3255
+        width: 89
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4af61433bb478004f9c25fb42b00f982
+      internalID: -1216249666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_102
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 3359
+        width: 75
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf18cc2d20c56d94b924b66f319df042
+      internalID: 349075465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_103
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 3350
+        width: 64
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f69d42b3ded15094ea1765a54bbb297d
+      internalID: -298489012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_104
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 3349
+        width: 96
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33854b7dfedb06a4198b2ff43100dccc
+      internalID: 1159368678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_105
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 3254
+        width: 54
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 950f89a058f219846881ba6f2c4c87ec
+      internalID: 990431372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_106
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 3179
+        width: 42
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06595b1f5b6b8d140b69acaf64317cd3
+      internalID: -216792789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_107
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 3184
+        width: 51
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cde8c48637ff404c9765be0408f3102
+      internalID: 1811836042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_108
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 3110
+        width: 61
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af49cff754649e04ea70cd5261d56129
+      internalID: 576656375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_109
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 3083
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83100d84ba74c544a9263a4417f576f3
+      internalID: -1148449128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_110
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 3099
+        width: 135
+        height: 206
+      alignment: 9
+      pivot: {x: 0.49631438, y: 0.089405246}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faab18371416fe54ca27f7e258334759
+      internalID: -1061428325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_111
+      rect:
+        serializedVersion: 2
+        x: 2297
+        y: 3098
+        width: 148
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4c88626462ee9142b72b66f5ac158cb
+      internalID: -900349488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_112
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 3152
+        width: 2584
+        height: 990
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 1107, y: -495}
+        - {x: 1010, y: 59}
+        - {x: 30, y: 100}
+        - {x: -354, y: 2}
+        - {x: -1292, y: -77}
+        - {x: -1292, y: 495}
+        - {x: 1292, y: 495}
+        - {x: 1292, y: -495}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d1564ad53aad444283ddff45d357c24
+      internalID: 420027167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_113
+      rect:
+        serializedVersion: 2
+        x: 2983
+        y: 2348
+        width: 197
+        height: 782
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b9a8ed606286b46990e579ce6c3a47
+      internalID: -1746038160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_114
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 2385
+        width: 230
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4231cd8686b7374f8eb7c4abb3a6fba
+      internalID: 376058178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_115
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 2380
+        width: 399
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 887f2f4ea22b71c4ebf303d1302133b2
+      internalID: 1529239831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attic_116
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 3514
+        width: 809
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78a7555d159545b40863c129975d5ad7
+      internalID: 17693539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      attic_0: 928307952
+      attic_1: 557328469
+      attic_10: -2129739258
+      attic_100: 225817557
+      attic_101: 1207481383
+      attic_102: -1216249666
+      attic_103: 349075465
+      attic_104: -298489012
+      attic_105: 1159368678
+      attic_106: 990431372
+      attic_107: -216792789
+      attic_108: 1811836042
+      attic_109: 576656375
+      attic_11: -1831618629
+      attic_110: -1061428325
+      attic_111: -900349488
+      attic_112: 420027167
+      attic_113: -1746038160
+      attic_114: 376058178
+      attic_115: 1529239831
+      attic_116: 17693539
+      attic_12: 1074841571
+      attic_13: -2003473948
+      attic_14: 57772598
+      attic_15: 676188841
+      attic_16: -199242927
+      attic_17: -908063517
+      attic_18: -1462335335
+      attic_19: 1167990379
+      attic_2: -144138425
+      attic_20: -488660674
+      attic_21: -281252379
+      attic_22: 211867618
+      attic_23: -713181457
+      attic_24: -1938431432
+      attic_25: 517451249
+      attic_26: 783827807
+      attic_27: -507894652
+      attic_28: 2102465931
+      attic_29: -1511564908
+      attic_3: -604410289
+      attic_30: -948215209
+      attic_31: 1304768978
+      attic_32: -481818210
+      attic_33: -530581648
+      attic_34: 412688012
+      attic_35: 1834070011
+      attic_36: -28727367
+      attic_37: 41760862
+      attic_38: 1186215584
+      attic_39: 1723653302
+      attic_4: -977077257
+      attic_40: -1679874274
+      attic_41: -1063481124
+      attic_42: 1663531482
+      attic_43: 603935424
+      attic_44: -1391047544
+      attic_45: -770453390
+      attic_46: 5896468
+      attic_47: 415069554
+      attic_48: 387233860
+      attic_49: -1642911790
+      attic_5: -1599981029
+      attic_50: -1229017556
+      attic_51: -1261491238
+      attic_52: -1965034232
+      attic_53: 1897371833
+      attic_54: 1885508382
+      attic_55: 1350937279
+      attic_56: 1262463197
+      attic_57: -1966058955
+      attic_58: -2070408897
+      attic_59: -2018977394
+      attic_6: 704623606
+      attic_60: -1865716589
+      attic_61: -879879606
+      attic_62: -209061825
+      attic_63: -1164005641
+      attic_64: 1557742145
+      attic_65: -527461648
+      attic_66: 196845913
+      attic_67: 2030890012
+      attic_68: -905233891
+      attic_69: 582925474
+      attic_7: -1401655020
+      attic_70: 104055865
+      attic_71: -1954141050
+      attic_72: -804081812
+      attic_73: -1655852147
+      attic_74: 655647055
+      attic_75: 654812040
+      attic_76: -1517989047
+      attic_77: 1180651838
+      attic_78: 969647732
+      attic_79: 1374778075
+      attic_8: 105891724
+      attic_80: 1108052107
+      attic_81: 1175582717
+      attic_82: -1478270012
+      attic_83: -1884911091
+      attic_84: -1106759369
+      attic_85: 691946460
+      attic_86: -1463043427
+      attic_87: -1684609946
+      attic_88: 1114565678
+      attic_89: 1050698121
+      attic_9: 1110925382
+      attic_90: 1496903386
+      attic_91: 489434528
+      attic_92: -2127993265
+      attic_93: 1045994753
+      attic_94: 1869897530
+      attic_95: -612387281
+      attic_96: 612910480
+      attic_97: 2074319779
+      attic_98: 265890062
+      attic_99: -284486696
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

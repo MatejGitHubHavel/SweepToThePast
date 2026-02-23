@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ground
+  - MovableBox
+  - Fog
+  - Timetravel_ignore
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - Ground
+  - Background
+  - InteractiveObjects
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 2362878143
+    locked: 0
+  - name: Mono_images
+    uniqueID: 1541520313
+    locked: 0
+  - name: Background_img
+    uniqueID: 3573356729
+    locked: 0
+  - name: BehindPlayer
+    uniqueID: 2566479463
+    locked: 0
+  - name: Player
+    uniqueID: 2147975491
+    locked: 0
+  - name: InFrontOfPlayer
+    uniqueID: 368257155
+    locked: 0
+  - name: Foreground
+    uniqueID: 2864863235
+    locked: 0

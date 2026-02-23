@@ -1,0 +1,945 @@
+fileFormatVersion: 2
+guid: be68be31803dfbd4e9a6728ad94c1722
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: futurebg_0
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 240
+        width: 1015
+        height: 1547
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 472.5, y: -410.5}
+        - {x: 450.5, y: -496.5}
+        - {x: 282.5, y: -720.5}
+        - {x: 149.5, y: -635.5}
+        - {x: 110.5, y: -643.5}
+        - {x: 54.5, y: -703.5}
+        - {x: -205.5, y: -699.5}
+        - {x: -436.5, y: -514.5}
+        - {x: -507.5, y: -501.5}
+        - {x: -507.5, y: -94.5}
+        - {x: -504.5, y: 189.5}
+        - {x: -431.5, y: 306.5}
+        - {x: -294.5, y: 403.5}
+        - {x: -285.5, y: 773.5}
+        - {x: -4.5, y: 771.5}
+        - {x: -18.5, y: 461.5}
+        - {x: 144.5, y: 347.5}
+        - {x: 184.5, y: 290.5}
+        - {x: 275.5, y: 262.5}
+        - {x: 385.5, y: 147.5}
+        - {x: 399.5, y: -143.5}
+        - {x: 507.5, y: -201.5}
+        - {x: 507.5, y: -400.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 688c31fa39a8acd4cb3bd4d5d1bd52e1
+      internalID: -421053604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 784
+        width: 1012
+        height: 1516
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 328, y: -758}
+        - {x: 185, y: -694}
+        - {x: 46, y: -758}
+        - {x: -95, y: -758}
+        - {x: -175, y: -654}
+        - {x: -284, y: -564}
+        - {x: -506, y: -547}
+        - {x: -506, y: 758}
+        - {x: 32, y: 758}
+        - {x: 44, y: 400}
+        - {x: 75, y: 326}
+        - {x: 169, y: 310}
+        - {x: 192, y: 252}
+        - {x: 315, y: 228}
+        - {x: 334, y: 85}
+        - {x: 399, y: 54}
+        - {x: 403, y: -198}
+        - {x: 506, y: -225}
+        - {x: 506, y: -611}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be01016aeafa41e4399f66d000289c3d
+      internalID: -1823181498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_2
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 0
+        width: 1081
+        height: 1074
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -540.5, y: -537}
+        - {x: -502.5, y: -377}
+        - {x: -499.5, y: -161}
+        - {x: -402.5, y: -118}
+        - {x: -367.5, y: -95}
+        - {x: -203.5, y: 178}
+        - {x: -91.5, y: 305}
+        - {x: 0.5, y: 291}
+        - {x: 93.5, y: 348}
+        - {x: 292.5, y: 537}
+        - {x: 346.5, y: 506}
+        - {x: 540.5, y: 477}
+        - {x: 515.5, y: 297}
+        - {x: 494.5, y: 97}
+        - {x: 489.5, y: -537}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 328e2fa115c7d9e4f9b1f85828d202da
+      internalID: -1910116721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_3
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 16
+        width: 1003
+        height: 1102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -492.5, y: -553.5}
+        - {x: -492.5, y: -105.5}
+        - {x: -337.5, y: -18.5}
+        - {x: -147.5, y: 246.5}
+        - {x: -95.5, y: 309.5}
+        - {x: -70.5, y: 314.5}
+        - {x: 68.5, y: 299.5}
+        - {x: 258.5, y: 481.5}
+        - {x: 283.5, y: 553.5}
+        - {x: 453.5, y: 500.5}
+        - {x: 476.5, y: 398.5}
+        - {x: 501.5, y: 381}
+        - {x: 472.5, y: -521}
+        - {x: 492.5, y: -553.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c93f9600524538b4fa9ac9f2440318b2
+      internalID: -241755626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_4
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1899
+        width: 722
+        height: 361
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f91f2883c9920914f9b44844bb0c6c40
+      internalID: 672681879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_5
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1632
+        width: 261
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1527ca4760cbbbf41912d21cd1f62380
+      internalID: 628726379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 367
+        width: 458
+        height: 533
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 177, y: -177.5}
+        - {x: 107, y: -229.5}
+        - {x: -30, y: -266.5}
+        - {x: -165, y: -266.5}
+        - {x: -206, y: -13.5}
+        - {x: -229, y: 266.5}
+        - {x: 95, y: 266.5}
+        - {x: 131, y: 200.5}
+        - {x: 159, y: 156.5}
+        - {x: 229, y: 149.5}
+        - {x: 229, y: -6.5}
+        - {x: 229, y: -94.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd2e2796f4480324f9ed182a3d92eb59
+      internalID: 710075780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_7
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 66
+        width: 231
+        height: 278
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1b087bcbfb0bca4c93b3559f0016d4d
+      internalID: -798763250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_8
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 532
+        width: 253
+        height: 293
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05738c4709f029b4aa98a33804ea570a
+      internalID: -137145758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_9
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 1403
+        width: 293
+        height: 324
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5715a520fb258984d82ee5d9b6b195c5
+      internalID: -763746988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_10
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 2112
+        width: 652
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -182, y: -47}
+        - {x: -217, y: -86}
+        - {x: -326, y: -86}
+        - {x: -326, y: 86}
+        - {x: 326, y: 86}
+        - {x: 326, y: 86}
+        - {x: 326, y: -52}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59e013d7fa081fd4aa2b50a50d68460b
+      internalID: 1764875596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_11
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 1762
+        width: 460
+        height: 364
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -125, y: -182}
+        - {x: -230, y: -131}
+        - {x: -230, y: 182}
+        - {x: 230, y: 182}
+        - {x: 230, y: -182}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcbbf9f7c33b76544a9f24bede18e746
+      internalID: -1820895046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_12
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1987
+        width: 372
+        height: 293
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 734b51fcc39c8b447826f92f5f7f7497
+      internalID: -1428642967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_13
+      rect:
+        serializedVersion: 2
+        x: 2257
+        y: 1588
+        width: 317
+        height: 364
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -112.5, y: -182}
+        - {x: -117.5, y: -41}
+        - {x: -158.5, y: 15}
+        - {x: -158.5, y: 182}
+        - {x: 158.5, y: 182}
+        - {x: 158.5, y: -182}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4166ba57d0d85844fbbf1da9cd76a69b
+      internalID: 624842526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_14
+      rect:
+        serializedVersion: 2
+        x: 2283
+        y: 974
+        width: 329
+        height: 610
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -164.5, y: -305}
+        - {x: -139.5, y: 209}
+        - {x: -70.5, y: 305}
+        - {x: 164.5, y: 305}
+        - {x: 164.5, y: -305}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e3adc3af1a23634597ec0d5f107ab2c
+      internalID: -564029236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_15
+      rect:
+        serializedVersion: 2
+        x: 2731
+        y: 1986
+        width: 311
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0e5b99483d4ae6459bf2a753dc8b3f6
+      internalID: 1191707550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_16
+      rect:
+        serializedVersion: 2
+        x: 2276
+        y: 28
+        width: 1175
+        height: 1974
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -587.5, y: -987}
+        - {x: -479.5, y: -167}
+        - {x: -370.5, y: -68}
+        - {x: -238.5, y: -50}
+        - {x: -230.5, y: 144}
+        - {x: -235.5, y: 439}
+        - {x: -238.5, y: 650}
+        - {x: -250.5, y: 972}
+        - {x: 18.5, y: 977}
+        - {x: 14.5, y: 502}
+        - {x: 159.5, y: 499}
+        - {x: 162.5, y: 274}
+        - {x: 9.2734375, y: 249.89087}
+        - {x: 67.5, y: -53}
+        - {x: 269.5, y: -22}
+        - {x: 388.5, y: -130}
+        - {x: 370.5, y: -475}
+        - {x: 587.5, y: -526}
+        - {x: 587.5, y: -987}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1b5cfc87db5bd243901134189d3ab21
+      internalID: 403259815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_17
+      rect:
+        serializedVersion: 2
+        x: 2926
+        y: 975
+        width: 381
+        height: 284
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c801b4ae9492d24882499af9d8a6345
+      internalID: -757392478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_18
+      rect:
+        serializedVersion: 2
+        x: 3025
+        y: 608
+        width: 574
+        height: 1692
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 261, y: -478}
+        - {x: 235, y: -581}
+        - {x: 223, y: -654}
+        - {x: 180, y: -833}
+        - {x: -5, y: -809}
+        - {x: -25, y: -731}
+        - {x: -47, y: -553}
+        - {x: -33, y: -234}
+        - {x: -111, y: -204}
+        - {x: -287, y: -194}
+        - {x: -287, y: 374}
+        - {x: -287, y: 514}
+        - {x: -241, y: 663}
+        - {x: -287, y: 846}
+        - {x: 287, y: 846}
+        - {x: 287, y: 160}
+        - {x: 287, y: -240}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc2309dcf7d36c24cb52ffeec2410027
+      internalID: -694714093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_19
+      rect:
+        serializedVersion: 2
+        x: 3694
+        y: 1994
+        width: 317
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9770c8897758d9a43a6196d42c9f61c0
+      internalID: -1053141449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_20
+      rect:
+        serializedVersion: 2
+        x: 3447
+        y: 0
+        width: 1150
+        height: 1994
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -14, y: 513}
+        - {x: 157, y: 501}
+        - {x: 154, y: 300}
+        - {x: -6, y: 266}
+        - {x: -7, y: 44}
+        - {x: 29, y: -12}
+        - {x: 351, y: -41}
+        - {x: 380, y: -149}
+        - {x: 343, y: -457}
+        - {x: 548, y: -480}
+        - {x: 575, y: -525}
+        - {x: 575, y: -696}
+        - {x: 575, y: -997}
+        - {x: 42, y: -997}
+        - {x: -575, y: -995}
+        - {x: -575, y: -730}
+        - {x: -518, y: -578}
+        - {x: -503, y: -273}
+        - {x: -479, y: -139}
+        - {x: -274, y: -25}
+        - {x: -256, y: 997}
+        - {x: -24, y: 997}
+        - {x: -15, y: 739}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fde1a1dd5bf8f7f43ac67f0629e86d5c
+      internalID: 770193979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_21
+      rect:
+        serializedVersion: 2
+        x: 3970
+        y: 1068
+        width: 1797
+        height: 1185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 314.5, y: -140.5}
+        - {x: 33.5, y: -592.5}
+        - {x: -863.5, y: -590.5}
+        - {x: -858.5, y: -483.5}
+        - {x: -674.5, y: -402.5}
+        - {x: -681.5, y: -158.5}
+        - {x: -852.5, y: -138.5}
+        - {x: -846.5, y: 305.5}
+        - {x: -851.5, y: 383.5}
+        - {x: -838.5, y: 588.5}
+        - {x: -79.5, y: 592.5}
+        - {x: 898.5, y: 592.5}
+        - {x: 898.5, y: 293.5}
+        - {x: 768.5, y: 267.5}
+        - {x: 618.5, y: 205.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5b8237932811cd47975ade9163ac4d2
+      internalID: 1787139109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_22
+      rect:
+        serializedVersion: 2
+        x: 4603
+        y: 41
+        width: 1161
+        height: 1880
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -567.5, y: -877}
+        - {x: -580.5, y: -83}
+        - {x: -545.5, y: 58}
+        - {x: -85.5, y: 120}
+        - {x: 231.5, y: 791}
+        - {x: 328.5, y: 890}
+        - {x: 373.5, y: 918}
+        - {x: 580.5, y: 940}
+        - {x: 580.5, y: -890}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c71b5d5960a2fc4f99e88a85d8d9d00
+      internalID: -1322015273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_23
+      rect:
+        serializedVersion: 2
+        x: 5802
+        y: 985
+        width: 226
+        height: 650
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47db0dc9ed2b20f46b8568a722e3d3c0
+      internalID: -671901098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_24
+      rect:
+        serializedVersion: 2
+        x: 5752
+        y: 0
+        width: 408
+        height: 1631
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 204, y: 815.5}
+        - {x: 201, y: -815.5}
+        - {x: -204, y: -815.5}
+        - {x: -204, y: -59.5}
+        - {x: -204, y: 92.5}
+        - {x: 60, y: 183.5}
+        - {x: 82, y: 815.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14c37536f58fb334298ad1dcbcf785c2
+      internalID: 1589380435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_25
+      rect:
+        serializedVersion: 2
+        x: 4105
+        y: 1407
+        width: 660
+        height: 809
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -189, y: -404.5}
+        - {x: -262, y: -331.5}
+        - {x: -330, y: -291.5}
+        - {x: -330, y: 404.5}
+        - {x: 330, y: 404.5}
+        - {x: 330, y: -404.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8a23e1b70a4e5e45aa778ff1417e6ec
+      internalID: -197526699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: futurebg_26
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 820
+        width: 1136
+        height: 1471
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -327, y: 336.5}
+        - {x: -296, y: 735.5}
+        - {x: 6, y: 735.5}
+        - {x: -4, y: 522.5}
+        - {x: 64, y: 342.5}
+        - {x: 136, y: 340.5}
+        - {x: 194, y: 253.5}
+        - {x: 291, y: 205.5}
+        - {x: 317, y: 101.5}
+        - {x: 388, y: 47.5}
+        - {x: 394, y: -207.5}
+        - {x: 481, y: -239.5}
+        - {x: 483, y: -410.5}
+        - {x: 470, y: -505.5}
+        - {x: 271, y: -720.5}
+        - {x: 146, y: -653.5}
+        - {x: 37, y: -735.5}
+        - {x: -166, y: -724.5}
+        - {x: -217, y: -564.5}
+        - {x: -505, y: -526.5}
+        - {x: -491, y: -37.5}
+        - {x: -503, y: 157.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6e9dcd33bd448d49b686ac3b92aed88
+      internalID: -261935094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      futurebg_0: -421053604
+      futurebg_1: -1823181498
+      futurebg_10: 249375474
+      futurebg_11: 1764875596
+      futurebg_12: -1820895046
+      futurebg_13: -1428642967
+      futurebg_14: 624842526
+      futurebg_15: -564029236
+      futurebg_16: 1191707550
+      futurebg_17: 403259815
+      futurebg_18: -757392478
+      futurebg_19: -694714093
+      futurebg_2: -1910116721
+      futurebg_20: -1053141449
+      futurebg_21: 770193979
+      futurebg_22: 1787139109
+      futurebg_23: -1322015273
+      futurebg_24: -671901098
+      futurebg_25: -197526699
+      futurebg_26: -261935094
+      futurebg_3: -241755626
+      futurebg_4: 672681879
+      futurebg_5: 628726379
+      futurebg_6: 710075780
+      futurebg_7: -798763250
+      futurebg_8: -137145758
+      futurebg_9: -763746988
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

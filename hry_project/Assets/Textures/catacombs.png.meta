@@ -1,0 +1,778 @@
+fileFormatVersion: 2
+guid: 8941917807849944bb6d60bd603f8979
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: catacombs_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 353
+        width: 406
+        height: 755
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -203, y: -377.5}
+        - {x: -203, y: 377.5}
+        - {x: 203, y: 377.5}
+        - {x: 203, y: 126.5}
+        - {x: 166, y: -371.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ddef63d25496a74dad8dc8d6998b4dd
+      internalID: 311826389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_1
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 733
+        width: 409
+        height: 336
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -82.5, y: -168}
+        - {x: -204.5, y: -168}
+        - {x: -204.5, y: 168}
+        - {x: 204.5, y: 168}
+        - {x: 204.5, y: 50}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af97d358b2e7eed4ab44b935ce115578
+      internalID: -615719009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_2
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 678
+        width: 440
+        height: 369
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -64, y: -184.5}
+        - {x: -135, y: -142.5}
+        - {x: -220, y: -62.5}
+        - {x: -220, y: 45.5}
+        - {x: -139, y: 106.5}
+        - {x: -133, y: 184.5}
+        - {x: 220, y: 184.5}
+        - {x: 220, y: -61.5}
+        - {x: 121, y: -61.5}
+        - {x: 60, y: -184.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 770e16b1b4ed7c84e91cb6dd3a223470
+      internalID: -1312281243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_3
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 867
+        width: 446
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7cf617ac894c6646aba427dccdcff1c
+      internalID: 680978146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_4
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 557
+        width: 374
+        height: 390
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3ee62b5a8c4a7a4190ae57defdbf24c
+      internalID: -987284341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_5
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 327
+        width: 379
+        height: 395
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 189.5, y: -197.5}
+        - {x: -189.5, y: -197.5}
+        - {x: -189.5, y: 197.5}
+        - {x: 149.5, y: 197.5}
+        - {x: 189.5, y: 102.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b10ddcb34d85df42b2a72854d863202
+      internalID: 1146307370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_6
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 398
+        width: 407
+        height: 445
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 34.5, y: -222.5}
+        - {x: -82.5, y: -130.5}
+        - {x: -178.5, y: -35.5}
+        - {x: -203.5, y: 36.5}
+        - {x: -203.5, y: 222.5}
+        - {x: -95.5, y: 124.5}
+        - {x: 163.5, y: -30.5}
+        - {x: 203.5, y: -58.5}
+        - {x: 203.5, y: -222.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6b5edbc26870b94c894d37e2b7979c4
+      internalID: 532381870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_7
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 409
+        width: 370
+        height: 368
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 42, y: -184}
+        - {x: -185, y: -184}
+        - {x: -185, y: 184}
+        - {x: 185, y: 184}
+        - {x: 185, y: -111}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 025ad015fe0731149bc5634ed64cd095
+      internalID: 768058783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_8
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 613
+        width: 311
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 208a27216bd5a9d43b3fde4c61bdc624
+      internalID: -512873131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_9
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 162
+        width: 150
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d41528c8b468e145bd4e66d5e9cbf0e
+      internalID: -1623704044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_10
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 138
+        width: 89
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 44.5, y: -54.5}
+        - {x: 1.5, y: -81.5}
+        - {x: -44.5, y: -80.5}
+        - {x: -44.5, y: 81.5}
+        - {x: 44.5, y: 81.5}
+        - {x: 44.5, y: 4.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed1aff823ec0ddf4f882bc864ee2c081
+      internalID: -806881166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_11
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 161
+        width: 123
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d306de4cca29914eac6be1a8dd7a4ca
+      internalID: 1546320728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_12
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 144
+        width: 102
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 51, y: 4.5}
+        - {x: 51, y: -64.5}
+        - {x: -20, y: -64.5}
+        - {x: -51, y: -8.5}
+        - {x: -51, y: 16.5}
+        - {x: -15, y: 64.5}
+        - {x: 28, y: 64.5}
+        - {x: 27, y: 13.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443e9ee9b67fb0b40b484aae961db22e
+      internalID: -1050349906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_13
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 121
+        width: 167
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 38.5, y: -65.5}
+        - {x: 4.5, y: -93.5}
+        - {x: -26.5, y: -93.5}
+        - {x: -29.5, y: -9.5}
+        - {x: -63.5, y: 3.5}
+        - {x: -83.5, y: 31.5}
+        - {x: -83.5, y: 93.5}
+        - {x: 83.5, y: 93.5}
+        - {x: 83.5, y: -93.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3056e2631ea45246a2a69101ab2f35f
+      internalID: 1471315891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_14
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 116
+        width: 85
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 4.5, y: -63}
+        - {x: -7.5, y: -31}
+        - {x: -42.5, y: -11}
+        - {x: -42.5, y: 19}
+        - {x: -36.5, y: 63}
+        - {x: 42.5, y: 63}
+        - {x: 42.5, y: -63}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d01e5c9b90730714bb22ce123bf25ba9
+      internalID: 17448300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_15
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 15
+        width: 275
+        height: 457
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -137.5, y: -228.5}
+        - {x: -137.5, y: 91.5}
+        - {x: -72.5, y: 193.5}
+        - {x: -0.5, y: 228.5}
+        - {x: 42.5, y: 220.5}
+        - {x: 137.5, y: 99.5}
+        - {x: 137.5, y: -228.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a9e0c191987ff14081b2390e9f45997
+      internalID: -1853645369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_16
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 28
+        width: 295
+        height: 360
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 031666c5f33091742ba2c820e47731ce
+      internalID: -976217933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_17
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 32
+        width: 244
+        height: 385
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b70beb5185d2114c8ea0d651d5351ea
+      internalID: -293755543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_18
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 38
+        width: 636
+        height: 455
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b21b311c39975844a7b3d79bb9e6f5a
+      internalID: 1245235019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_19
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 21
+        width: 174
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a85530e4831373409348c66b1d237e5
+      internalID: -1662944859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_21
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 23
+        width: 138
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -69, y: -70.5}
+        - {x: -69, y: 15.5}
+        - {x: -31, y: 42.5}
+        - {x: -27, y: 70.5}
+        - {x: 69, y: 70.5}
+        - {x: 69, y: -70.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eab7234a22b70d478b0c5312feb5db2
+      internalID: -888209179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_22
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 18
+        width: 129
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -64.5, y: -67}
+        - {x: -64.5, y: 68}
+        - {x: -1.5, y: 68}
+        - {x: 64.5, y: 34}
+        - {x: 64.5, y: -68}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70fbb4a62de2d40439c86e3106b48111
+      internalID: 377113934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_23
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 11
+        width: 120
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -60, y: -63.5}
+        - {x: -60, y: 63.5}
+        - {x: -27, y: 63.5}
+        - {x: -0.65283203, y: 29.534424}
+        - {x: 28, y: 63.5}
+        - {x: 60, y: 63.5}
+        - {x: 60, y: -63.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81978e44707fcaa4ea2ccf72c0904a74
+      internalID: -1563161099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_24
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 13
+        width: 105
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -52.5, y: -62.5}
+        - {x: -51.5, y: 62.5}
+        - {x: -7.5, y: 62.5}
+        - {x: 14.5, y: 37.5}
+        - {x: 51.5, y: 61.5}
+        - {x: 52.5, y: -62.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b24b3af8eb2a88749ac7d3fe79c6c93f
+      internalID: 1070934259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: catacombs_25
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 35
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbdbe5b75c14be941837bcb4e2a8d5f9
+      internalID: 2032020345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      catacombs_0: 311826389
+      catacombs_1: -615719009
+      catacombs_10: -806881166
+      catacombs_11: 1546320728
+      catacombs_12: -1050349906
+      catacombs_13: 1471315891
+      catacombs_14: 17448300
+      catacombs_15: -1853645369
+      catacombs_16: -976217933
+      catacombs_17: -293755543
+      catacombs_18: 1245235019
+      catacombs_19: -1662944859
+      catacombs_2: -1312281243
+      catacombs_20: -819231231
+      catacombs_21: -888209179
+      catacombs_22: 377113934
+      catacombs_23: -1563161099
+      catacombs_24: 1070934259
+      catacombs_25: 2032020345
+      catacombs_3: 680978146
+      catacombs_4: -987284341
+      catacombs_5: 1146307370
+      catacombs_6: 532381870
+      catacombs_7: 768058783
+      catacombs_8: -512873131
+      catacombs_9: -1623704044
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

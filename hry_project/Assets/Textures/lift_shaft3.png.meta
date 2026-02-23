@@ -1,0 +1,489 @@
+fileFormatVersion: 2
+guid: f71a87ec752fc5c4282884f9cd32289d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lift_shaft3_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 0
+        width: 188
+        height: 2560
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89cde0850bc77644fb5c81500e5ad981
+      internalID: -1847535989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lift_shaft3_1
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 0
+        width: 363
+        height: 2560
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 181.5, y: 732}
+        - {x: 181.5, y: 366}
+        - {x: 181.5, y: -72}
+        - {x: 131.5, y: -382}
+        - {x: 108.5, y: -587}
+        - {x: 134.5, y: -878}
+        - {x: 162.5, y: -1100}
+        - {x: 59.5, y: -1231}
+        - {x: -120.5, y: -1228}
+        - {x: -168.5, y: -1052}
+        - {x: -181.5, y: -921}
+        - {x: -181.5, y: -641}
+        - {x: -168.5, y: -289}
+        - {x: -154.5, y: -44}
+        - {x: -122.5, y: 309}
+        - {x: -98.5, y: 524}
+        - {x: -92.5, y: 740}
+        - {x: -59.5, y: 1062}
+        - {x: -60.5, y: 1236}
+        - {x: 181.5, y: 1225}
+        - {x: 181.5, y: 1085}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b4cbd37739ec454bac64c853ae19d76
+      internalID: -545466578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lift_shaft3_2
+      rect:
+        serializedVersion: 2
+        x: 2265
+        y: 954
+        width: 313
+        height: 553
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba7773b77cb2a5f43aa58061ddbec115
+      internalID: -1602646478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lift_shaft3_3
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 425
+        width: 318
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20ea6076810e16144b3674f9784107f6
+      internalID: -1639249839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lift_shaft3_4
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 977
+        width: 436
+        height: 269
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b21569a864a63d34d861f9dfd11cd425
+      internalID: -494851099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lift_shaft3_5
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 1252
+        width: 441
+        height: 275
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da41b26bc8121ab4893062c421d18094
+      internalID: 734982871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lift_shaft3_6
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 1528
+        width: 434
+        height: 996
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13ed73b3ccdabd843a7165b8dbfc5d23
+      internalID: -1132519813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lift_shaft3_7
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 1530
+        width: 365
+        height: 1013
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b04f91ef5441b74fa02f9c201fde302
+      internalID: 272819647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lift_shaft3_8
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 0
+        width: 378
+        height: 2514
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -185.5, y: -1257}
+        - {x: -189, y: -1046}
+        - {x: -174, y: -794}
+        - {x: -158, y: -647}
+        - {x: -165, y: -483}
+        - {x: -129, y: -176}
+        - {x: -100, y: 286}
+        - {x: -92, y: 610}
+        - {x: -67, y: 1257}
+        - {x: 189, y: 1257}
+        - {x: 189, y: 970}
+        - {x: 165, y: 481}
+        - {x: 163, y: 93}
+        - {x: 149, y: -215}
+        - {x: 189, y: -406}
+        - {x: 189, y: -859}
+        - {x: 185.5, y: -1251}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a2ed1963466f244db83fdb8aba42f49
+      internalID: -2080590428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lift_shaft3_9
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 23
+        width: 218
+        height: 2536
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 109, y: 326}
+        - {x: 109, y: -272}
+        - {x: 109, y: -769}
+        - {x: 70, y: -1022}
+        - {x: 55, y: -1223}
+        - {x: 18, y: -1268}
+        - {x: -36, y: -1268}
+        - {x: -74, y: -1227}
+        - {x: -93, y: -1082}
+        - {x: -94, y: -743}
+        - {x: -51, y: -228}
+        - {x: -35, y: 270}
+        - {x: -42, y: 669}
+        - {x: -49, y: 1268}
+        - {x: 109, y: 1268}
+        - {x: 109, y: 850}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b966c183884fa3f4c8d51f5ae4719816
+      internalID: 820193141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lift_shaft3_10
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 10
+        width: 390
+        height: 2538
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -125, y: -1252}
+        - {x: -178, y: -1048}
+        - {x: -182, y: -866}
+        - {x: -180, y: -496}
+        - {x: -152, y: -3}
+        - {x: -98, y: 515}
+        - {x: -92, y: 944}
+        - {x: -71, y: 1243}
+        - {x: 195, y: 1258}
+        - {x: 195, y: 674}
+        - {x: 146, y: -92}
+        - {x: 142, y: -481}
+        - {x: 155, y: -855}
+        - {x: 178, y: -1259}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf086bb59fd18c643a18d16941bba316
+      internalID: -1555933859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lift_shaft3_11
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 0
+        width: 405
+        height: 2535
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -202.5, y: -1267.5}
+        - {x: -143.5, y: 190.5}
+        - {x: -150.5, y: 260.5}
+        - {x: -176.5, y: 392.5}
+        - {x: -180.5, y: 554.5}
+        - {x: -184.5, y: 834.5}
+        - {x: -187.5, y: 1003.5}
+        - {x: -187.5, y: 1064.5}
+        - {x: -175.5, y: 1156.5}
+        - {x: -96.5, y: 1244.5}
+        - {x: 202.5, y: 1267.5}
+        - {x: 191.5, y: 918.5}
+        - {x: 167.5, y: 555.5}
+        - {x: 91.5, y: -198.5}
+        - {x: 62.5, y: -647.5}
+        - {x: 66.5, y: -887.5}
+        - {x: 157.5, y: -1267.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96bb41c27b61e344395b8e38460aa971
+      internalID: -901730895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      lift_shaft3_0: -1847535989
+      lift_shaft3_1: -545466578
+      lift_shaft3_10: -1555933859
+      lift_shaft3_11: -901730895
+      lift_shaft3_2: -1602646478
+      lift_shaft3_3: -1639249839
+      lift_shaft3_4: -494851099
+      lift_shaft3_5: 734982871
+      lift_shaft3_6: -1132519813
+      lift_shaft3_7: 272819647
+      lift_shaft3_8: -2080590428
+      lift_shaft3_9: 820193141
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
